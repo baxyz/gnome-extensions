@@ -1,6 +1,6 @@
 # AGENTS.md — baxyz `gnome-extensions`
 
-This repository inherits the [canonical workspace rules](https://github.com/baxyz/.dev/blob/main/AGENTS.md). Only project-specific details are documented here.
+This repository inherits the [canonical workspace rules](https://github.com/baxyz/kyber/blob/main/AGENTS.md). Only project-specific details are documented here.
 
 ## Scope
 
