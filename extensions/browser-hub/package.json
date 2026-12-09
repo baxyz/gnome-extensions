@@ -52,7 +52,7 @@
     "esbuild": "catalog:",
     "oxfmt": "catalog:",
     "oxlint": "catalog:",
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "tsx": "catalog:",
     "typescript": "catalog:",
     "vite": "catalog:",
