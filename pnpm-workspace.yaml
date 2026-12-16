@@ -15,13 +15,13 @@ catalog:
   '@girs/gnome-shell-49': 'npm:@girs/gnome-shell@^49.1.0'
   '@girs/gnome-shell-50': 'npm:@girs/gnome-shell@^50.0.4'
   '@girs/gnome-shell-51': 'npm:@girs/gnome-shell@^51.0.1'
-  '@types/node': '^26.6.11'
+  '@types/node': '^26.6.12'
   '@vitest/ui': '^5.1.2'
   esbuild: '^0.28.2'
-  oxfmt: '^0.80.0'
-  oxlint: '^1.95.0'
+  oxfmt: '^0.82.0'
+  oxlint: '^1.97.0'
   typescript: '7.0.2'
-  vite: '^8.4.0'
+  vite: '^8.4.2'
   vitest: '^5.1.2'
   '@helpers4/array': '^3.1.12'
   '@helpers4/color': '^3.1.12'
@@ -29,7 +29,7 @@ catalog:
   '@helpers4/guard': '^3.1.12'
   '@helpers4/object': '^3.1.12'
   '@helpers4/promise': '^3.1.12'
-  tsx: '^4.23.15'
+  tsx: '^4.23.16'
 
 minimumReleaseAgeExclude:
   - mozlz4@0.2.4
